@@ -217,7 +217,7 @@ Después de iniciar exitosamente, visite `http://localhost:8080` para abrir la i
 cd MediaCrawler
 
 # Crear entorno virtual
-# Mi versión de python es: 3.9.6, las librerías en requirements.txt están basadas en esta versión
+# Mi versión de python es: 3.11, las librerías en requirements.txt están basadas en esta versión
 # Si usa otras versiones de python, las librerías en requirements.txt pueden no ser compatibles, por favor resuelva por su cuenta
 python -m venv venv
 

@@ -217,7 +217,7 @@ After successful startup, visit `http://localhost:8080` to open the WebUI interf
 cd MediaCrawler
 
 # Create virtual environment
-# My python version is: 3.9.6, the libraries in requirements.txt are based on this version
+# My python version is: 3.11, the libraries in requirements.txt are based on this version
 # If using other python versions, the libraries in requirements.txt may not be compatible, please resolve on your own
 python -m venv venv
 
